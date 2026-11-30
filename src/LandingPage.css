@@ -923,6 +923,107 @@ body {
   max-width: 150px;
 }
 
+/* Закрытая регистрация */
+.btn-nav-closed {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: rgba(255, 255, 255, 0.85) !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  cursor: not-allowed !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.btn-hero-closed {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #ffffff !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.35) !important;
+  backdrop-filter: blur(10px);
+  cursor: not-allowed !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.registration-closed-card {
+  max-width: 680px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid rgba(27, 67, 50, 0.12);
+  border-radius: 24px;
+  padding: 44px 36px;
+  text-align: center;
+  box-shadow:
+    0 14px 36px rgba(27, 67, 50, 0.08),
+    0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.registration-closed-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  background: rgba(220, 38, 38, 0.08);
+  border: 1px solid rgba(220, 38, 38, 0.22);
+  color: #b91c1c;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.registration-closed-icon {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: rgba(27, 67, 50, 0.07);
+  color: var(--primary-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.registration-closed-card h3 {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary-green);
+  margin-bottom: 12px;
+}
+
+.registration-closed-card p {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--text-muted);
+  margin: 0 auto 26px;
+  max-width: 540px;
+}
+
+.registration-closed-program-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 26px;
+  border-radius: 12px;
+  background: var(--primary-green);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.registration-closed-program-btn:hover {
+  background: #2d6a4f;
+  transform: translateY(-2px);
+}
+
 /* Бесконечная плавная карусель партнёров (Marquee) */
 .partners-marquee {
   width: 100%;

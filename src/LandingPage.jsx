@@ -10,8 +10,8 @@ import {
   Calendar,
   Users,
   ArrowUpRight,
+  Lock,
 } from "lucide-react";
-import RegistrationForm from "./RegistrationForm";
 import LanguageSelector from "./components/LanguageSelector";
 import ProgramSection from "./components/ProgramSection";
 import VenueMap from "./components/VenueMap";
@@ -79,13 +79,6 @@ const LandingPage = () => {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [mobileMenuOpen]);
 
-  const scrollToRegistration = () => {
-    const regSection = document.getElementById("registration");
-    if (regSection) {
-      regSection.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   return (
     <div className="landing-container">
       <nav className="navbar">
@@ -127,8 +120,14 @@ const LandingPage = () => {
 
         <div className="nav-actions desktop-only">
           <LanguageSelector />
-          <button className="btn-nav" onClick={scrollToRegistration}>
-            {t.nav.registerBtn}
+          <button
+            type="button"
+            className="btn-nav btn-nav-closed"
+            disabled
+            aria-disabled="true"
+          >
+            <Lock size={14} />
+            <span>{t.registration.closed.badge}</span>
           </button>
         </div>
 
@@ -202,13 +201,13 @@ const LandingPage = () => {
         </ul>
         <div className="mobile-drawer-footer">
           <button
-            className="btn-nav btn-drawer-nav"
-            onClick={() => {
-              scrollToRegistration();
-              closeMobileMenu();
-            }}
+            type="button"
+            className="btn-nav btn-drawer-nav btn-nav-closed"
+            disabled
+            aria-disabled="true"
           >
-            {t.nav.registerBtn}
+            <Lock size={14} />
+            <span>{t.registration.closed.badge}</span>
           </button>
         </div>
       </div>
@@ -254,8 +253,14 @@ const LandingPage = () => {
           </a>
         </div>
 
-        <button className="btn-hero" onClick={scrollToRegistration}>
-          {t.hero.cta}
+        <button
+          type="button"
+          className="btn-hero btn-hero-closed"
+          disabled
+          aria-disabled="true"
+        >
+          <Lock size={18} />
+          <span>{t.registration.closed.badge}</span>
         </button>
       </header>
 
@@ -308,7 +313,20 @@ const LandingPage = () => {
           <p>{t.registration.subtitle}</p>
         </div>
 
-        <RegistrationForm />
+        <div className="registration-closed-card">
+          <div className="registration-closed-badge">
+            <Lock size={15} />
+            <span>{t.registration.closed.badge}</span>
+          </div>
+          <div className="registration-closed-icon" aria-hidden="true">
+            <Lock size={34} strokeWidth={1.8} />
+          </div>
+          <h3>{t.registration.closed.title}</h3>
+          <p>{t.registration.closed.desc}</p>
+          <a href="#program" className="registration-closed-program-btn">
+            {t.registration.closed.programBtn}
+          </a>
+        </div>
       </section>
 
       <section className="section partners-section" id="partners">

@@ -51,7 +51,13 @@ export const translations = {
     registration: {
       title: "Онлайн-регистрация участников",
       subtitle:
-        "Заполните форму ниже для получения электронного бейджа участника",
+        "Приём заявок на участие в Digital AgriExpo Tajikistan-2026 завершён",
+      closed: {
+        badge: "Регистрация закрыта",
+        title: "Регистрация участников завершена",
+        desc: "Онлайн-регистрация на Digital AgriExpo Tajikistan-2026 закрыта. Благодарим за проявленный интерес! Вы можете ознакомиться с программой мероприятия и картой проведения.",
+        programBtn: "Перейти к программе",
+      },
       labels: {
         fullName: "ФИО (Полное имя)",
         email: "Электронная почта (Email)",
@@ -224,7 +230,13 @@ export const translations = {
     registration: {
       title: "Бақайдгирии онлайни иштирокчиён",
       subtitle:
-        "Формаи зеринро барои гирифтани бейҷи электронии иштирокчӣ пур кунед",
+        "Қабули дархостҳо барои иштирок дар Digital AgriExpo Tajikistan-2026 ба анҷом расид",
+      closed: {
+        badge: "Бақайдгирӣ баста шудааст",
+        title: "Бақайдгирии иштирокчиён ба анҷом расид",
+        desc: "Бақайдгирии онлайнӣ барои Digital AgriExpo Tajikistan-2026 баста шудааст. Барои таваҷҷуҳатон ташаккур! Шумо метавонед бо барномаи чорабинӣ ва харитаи макон шинос шавед.",
+        programBtn: "Гузаштан ба барнома",
+      },
       labels: {
         fullName: "Ному насаб (Пурра)",
         email: "Почтаи электронӣ (Email)",
@@ -397,7 +409,13 @@ export const translations = {
     registration: {
       title: "Online Participant Registration",
       subtitle:
-        "Fill out the form below to receive your digital participant badge",
+        "Registration for Digital AgriExpo Tajikistan-2026 is now closed",
+      closed: {
+        badge: "Registration Closed",
+        title: "Participant Registration is Closed",
+        desc: "Online registration for Digital AgriExpo Tajikistan-2026 has closed. Thank you for your interest! You can review the conference program and venue map above.",
+        programBtn: "View Program",
+      },
       labels: {
         fullName: "Full Name",
         email: "Email Address",
