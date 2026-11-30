@@ -36,7 +36,7 @@ export const programData = {
             type: "plenary",
             title: "Ифтитоҳи Конференсия. Ҷаласаи пленарӣ",
             description:
-              "Мавзӯъ: «Стратегияи рақамикунонии маҷмааи агросаноатии Тоҷикистон: дастовардҳои калидӣ ва самтҳои рушд».\n09:30–09:35 — Ифтитоҳи расмии Конференсия: Сухани муқаддимавии модератор.\n09:35–09:45 — Сухани ифтитоҳӣ: Намояндаи Ҳукумати Ҷумҳурии Тоҷикистон.\n09:45–09:55 — Навори видеоӣ: «Дастовардҳои калидӣ дар рақамикунонии соҳаи кишоварзии Тоҷикистон».\n09:55–10:30 — Нигоҳи шарикони рушд ва ҷонибҳои калидии манфиатдор (KOICA, Бонки Ҷаҳонӣ, Бонки Осиёии Рушд, ФАО, Ассотсиатсияи хоҷагиҳои деҳқонӣ).\n10:30–11:00 — Ҷамъбасти ҷаласаи пленарӣ ва муаррифии бахшҳои мавзӯӣ.",
+              "Мавзӯъ: «Стратегияи рақамикунонии маҷмааи агросаноатии Тоҷикистон: дастовардҳои калидӣ ва самтҳои рушд».\n09:30–09:35 — Ифтитоҳи расмии Конференсия: Сухани муқаддимавии модератор.\n09:35–09:45 — Сухани ифтитоҳӣ: Намояндаи Ҳукумати Ҷумҳурии Тоҷикистон.\n09:45–09:55 — Навори видеоӣ: «Дастовардҳои калидӣ дар рақамикунонии соҳаи кишоварзии Тоҷикистон».\n09:55–10:50 — Маросими супоридани сипосномаҳо барои ҳамкорӣ ба шарикони рушд ва ҷонибҳои манфиатдори калидӣ.\n10:50–11:00 — Ҷамъбасти ҷаласаи пленарӣ ва эълони сессияҳои мавзӯӣ.",
           },
           {
             time: "11:00 – 12:30",
@@ -179,7 +179,7 @@ export const programData = {
             type: "plenary",
             title: "Открытие Конференции. Пленарная сессия",
             description:
-              "Тема: «Стратегия цифровизации агропромышленного комплекса Таджикистана: ключевые достижения и векторы развития».\n09:30–09:35 — Официальное открытие Конференции: Вступительное слово модератора.\n09:35–09:45 — Приветственное слово: Представитель Правительства Республики Таджикистан.\n09:45–09:55 — Видеоролик: «Ключевые достижения в цифровизации сельского хозяйства Таджикистана».\n09:55–10:30 — Взгляд партнеров по развитию и ключевых стейкхолдеров (KOICA, Всемирный банк, Азиатский банк развития, ФАО, Ассоциация дехканских хозяйств).\n10:30–11:00 — Подведение итогов пленарной сессии и презентация тематических секций.",
+              "Тема: «Стратегия цифровизации сельского хозяйства Таджикистана: ключевые достижения и векторы развития».\n09:30–09:35 — Официальное открытие сессии: Приветственное слово модератора.\n09:35–09:45 — Вступительное слово: Представитель Правительства Республики Таджикистан.\n09:45–09:55 — Видеопрезентация «Ключевые достижения в цифровой трансформации сельского хозяйства Таджикистана».\n09:55–10:50 — Церемония вручения благодарственных сертификатов за сотрудничество партнерам по развитию и ключевым стейкхолдерам.\n10:50–11:00 — Подведение итогов пленарной сессии и анонс тематических сессий.",
           },
           {
             time: "11:00 – 12:30",
@@ -321,9 +321,9 @@ export const programData = {
             time: "09:30 – 11:00",
             category: "Plenary",
             type: "plenary",
-            title: "Conference Opening & Plenary Session",
+            title: "Conference Opening. Plenary Session",
             description:
-              "Topic: «Digitalization Strategy of Tajikistan's Agro-Industrial Complex: Key Achievements and Growth Vectors».\n09:30–09:35 — Official Conference Opening: Moderator's introductory remarks.\n09:35–09:45 — Opening Address: Representative of the Government of the Republic of Tajikistan.\n09:45–09:55 — Video Presentation: «Key Achievements in Digitalizing Agriculture in Tajikistan».\n09:55–10:30 — Perspectives of Development Partners and Key Stakeholders (KOICA, World Bank, Asian Development Bank, FAO, Association of Dehkan Farms).\n10:30–11:00 — Plenary Wrap-up and Introduction of Thematic Sessions.",
+              "Topic: «Digital Transformation of Agriculture in Tajikistan: Key Achievements and Future Directions».\n09:30–09:35 — Official opening of the session: Welcome speech by the moderator.\n09:35–09:45 — Opening remarks: Representative of the Government of the Republic of Tajikistan.\n09:45–09:55 — Video presentation «Key achievements in the Digital Transformation of Agriculture in Tajikistan».\n09:55–10:50 — Award ceremony of certificates of appreciation for cooperation to development partners and key stakeholders.\n10:50–11:00 — Summary of the plenary session and announcement of thematic sessions.",
           },
           {
             time: "11:00 – 12:30",
@@ -388,9 +388,9 @@ export const programData = {
             time: "16:45 – 17:30",
             category: "Closing",
             type: "resolution",
-            title: "Conference Concluding Session",
+            title: "Closing session: key conclusions of the conference. Closing remarks",
             description:
-              "Key conference takeaways and closing remarks — Ministry of Agriculture of the Republic of Tajikistan together with WFP and the private sector.",
+              "• Representative of the Ministry of Agriculture of the Republic of Tajikistan\n• WFP Representative",
           },
         ],
       },
