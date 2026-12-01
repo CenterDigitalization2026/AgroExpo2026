@@ -13,6 +13,7 @@ import {
   Lock,
 } from "lucide-react";
 import LanguageSelector from "./components/LanguageSelector";
+import ExpoFloorplan from "./components/ExpoFloorplan";
 import ProgramSection from "./components/ProgramSection";
 import VenueMap from "./components/VenueMap";
 import { useLanguage } from "./i18n/LanguageContext";
@@ -300,6 +301,9 @@ const LandingPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Exhibition Floorplan & Stands Section */}
+      <ExpoFloorplan currentLang={language} />
 
       {/* Program Section */}
       <ProgramSection currentLang={language} />
